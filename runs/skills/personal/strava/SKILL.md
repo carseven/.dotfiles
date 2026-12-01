@@ -35,6 +35,10 @@ Use the chrome-devtools tools (`chrome-devtools-*`). Do not use the integrated b
 | Distance, moving time, elevation | Summary values. Elevation is `0` for a treadmill unless the watch recorded it. |
 | Description | Free text. Hevy writes the strength log here. |
 
+For bouldering activities, read the description for the athlete's notes on
+completed problems and colors. Report counts as recorded; gym color ranges
+do not establish a specific grade for each problem.
+
 ## Hevy strength logs
 
 The Hevy app posts a Strava activity for each strength session.
