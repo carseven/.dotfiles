@@ -1,6 +1,6 @@
 ---
 name: mountain-trainning
-description: "Use to learn about, plan, or review climbing, aerobic (Z1-Z2 base, AeT, trail running, half marathon and race-time targets, ski mountaineering, alpinism), and bodyweight strength training, using four training books and supplementary athlete and coaching sources."
+description: "Use to learn about, plan, or review climbing, trail running, alpinism, and bodyweight strength. Provides source-aware advice, concise training plans, and athlete-approved plan revisions."
 ---
 
 # Mountain training
@@ -14,11 +14,12 @@ source and section when explaining a recommendation.
 
 Load [the cross-book synthesis](./references/synthesis.md) first. It shows
 what each book covers and omits, how they differ, and how to combine them.
-Then load only the file that matches the question. Each file ends with a
-decision guide, questions to ask the athlete, and known gaps.
+Then load only the file that matches the question. Follow its source labels,
+limits, and decision guidance.
 
 | Topic | Load |
 |---|---|
+| Plan creation, athlete-approved revisions, concise plan format, and km-effort | [planning.md](./references/planning.md) |
 | Aerobic base, zones, AeT and LT tests, recovery monitoring, running, ski mountaineering | [uphill-athlete.md](./references/uphill-athlete.md) |
 | Trail-running preparation, terrain-specific skills, and Kilian Jornet's training case study | [trail-running.md](./references/trail-running.md) |
 | Alpine periodisation, strength and muscular endurance phases, climbing fitness, altitude, nutrition | [new-alpinism.md](./references/new-alpinism.md) |
@@ -94,32 +95,34 @@ include them, so the references must work without them.
 6. Invite feedback on completed work, effort, recovery, and symptoms. Adjust
    the plan to actual training rather than assuming sessions were completed.
 
-When reviewing a plan, first compare it with the athlete's goal, recent
-training, and recovery. Explain which changes are necessary and why; retain
-what already works.
+When the athlete requests a plan change or reports a material change, such as
+an injury, use the planning workflow to assess the named goal and propose
+updates. Get approval before editing the plan.
+
+For plan creation or requested revisions, follow
+[the planning workflow](./references/planning.md).
 
 ## Plan document
 
-The athlete follows the plan, so a saved plan holds the plan only.
-Put these in the chat reply, not in the file:
+The athlete follows the plan, so keep its file concise and actionable. Use one
+Markdown file per goal in a location the athlete provides or already uses.
+Ask before choosing a location when none is clear.
 
-- the analysis of their data and the reasons for each choice
-- caveats about estimates, and open questions
-- book citations and sources
-- notes for the agent
+Keep the goal, brief relevant context and training rules, dated schedule,
+reusable routines, progression criteria, and a compact log when requested.
+Define each routine once. Do not repeat the full athlete profile or routine
+details in every week.
 
-The file keeps the goals, the rules the athlete must follow, the weekly
-template, the calendar, each session in detail, the tests, and a log.
-Keep the style the athlete asks for. Do not apply another skill's template
-unless the athlete asks for it. If the athlete asks to shorten the file,
-cut explanations first.
+Put detailed analysis, sources, and explanations in the chat or the relevant
+skill reference. Keep safety information and material uncertainty clear when
+they affect a decision.
 
 ## Athlete data
 
-Use the `zepp` skill for workouts, sleep, and resting heart rate from the watch.
-Use the `strava` skill for activities and Hevy strength logs.
-Use them only when the athlete asks you to base a plan on their recent training.
-Do not use the `training-coach` skill unless the athlete asks for it.
+Use `zepp` and `strava` data when a plan or requested revision depends on
+recent training and those sources are available. Ask before refreshing Zepp
+data. If data is unavailable, use the athlete's answers and state what is
+missing. Do not invent measurements or completed sessions.
 
 ## Source handling
 

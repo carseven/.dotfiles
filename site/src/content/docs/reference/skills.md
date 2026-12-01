@@ -28,9 +28,9 @@ Rerunning it refreshes the selected skills from their sources.
 - [`socratic-tutor`](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) for Socratic tutoring.
   The vendored copy is from [revision `7c6715c`](https://github.com/janestreet/agent_skills/tree/7c6715c29548a3b39d4a9545c698ee4fd17a7213/socratic-tutor).
   Update the local copy and its MIT license to refresh it.
-- Personal skills in this repository: `pr-review`, `show-me`, `meeting-to-jira`, `training-coach`, `route-planner`, `hpbw-adr`, `mountain-trainning`, `zepp`, and `strava`.
+- Personal skills in this repository: `pr-review`, `show-me`, `meeting-to-jira`, `route-planner`, `hpbw-adr`, `mountain-trainning`, `zepp`, and `strava`.
 
-The `mountain-trainning` skill summarizes four training books and a climbing course.
+The `mountain-trainning` skill summarizes four training books, a climbing course, and a trail-running case study. It also supports concise plan creation and athlete-approved revisions.
 The repository contains neither the books nor the course files. Its `.gitignore` excludes local Markdown conversions of the books, the unpacked course folder `sources/`, and zip files.
 If you keep those files in the skill folder, installation can copy them into global skill directories.
 Check your rights to the files before you share an installed copy.
