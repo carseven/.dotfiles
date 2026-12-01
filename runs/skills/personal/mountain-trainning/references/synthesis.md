@@ -13,8 +13,9 @@ Tags: **[B]** the books state it. **[SOURCE]** the cited supplementary source st
 | *The Climbing Bible: Practical Exercises* (Mobråten, Christophersen, 2022) | [climbing-bible.md](./climbing-bible.md) | Climbing technique, footwork, warm-up, wall and finger strength, campus, youth climbers, trad and alpine notes | Aerobic endurance, power-endurance programming, periodisation, mobility, mental training |
 | *Overcoming Gravity*, 2nd ed. (Low, 2016) | [overcoming-gravity.md](./overcoming-gravity.md) | Bodyweight theory, programming, progression families, injury management | Fingers and hangboard, aerobic base, hamstring and glute ladders |
 | *The Training Characteristics of Kilian Jornet* (Jornet, account through 2018) | [trail-running.md](./trail-running.md) | An elite athlete's trail running and ski mountaineering history, terrain skills, and race preparation | A validated plan for other athletes, general fueling or altitude protocols |
+| Planning and km-effort guidance | [planning.md](./planning.md) | A concise plan workflow, athlete-approved revisions, and a rough terrain-adjusted distance measure | A complete measure of training load or an automatic training-data sync |
 
-The four book sources are Markdown conversions. Figures, charts, tables, and videos are missing or flattened. Each per-book file lists its own gaps. The Jornet account is a separate PDF and contains unsafe experiments; see its reference before applying it. Cross-check any number you plan to prescribe.
+The book summaries use Markdown conversions. Selected Overcoming Gravity sections were also checked against a second-edition EPUB; see its reference for the scope. Figures, charts, tables, and videos may be missing or flattened in the conversions. Each per-book file lists its own gaps. The Jornet account is a separate PDF and contains unsafe experiments; see its reference before applying it. The planning reference defines km-effort as a rough comparison, not a physiological load measure.
 
 ## 2. Which book answers which question
 

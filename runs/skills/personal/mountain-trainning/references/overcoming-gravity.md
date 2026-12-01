@@ -8,7 +8,9 @@
 - Author: Steven Low (former gymnast and coach).
 - Edition: second edition. Copyright year 2016. Publisher: Battle Ground Creative (Houston).
 - First edition: 2011. The second edition aims to be simpler and easier to teach.
-- Source file: `../Overcoming Gravity_ ... (Second Edition)-to-markdown.md` (automatic conversion).
+- Source: an automatic Markdown conversion, with selected sections checked
+  against a user-provided second-edition EPUB. EPUB metadata gives 2019; its
+  copyright page gives 2016. The EPUB is not included in the repository.
 - This file is an original paraphrase. It does not reproduce the book's charts, tables, progression lists or sample routines.
 
 ### Scope of the book
@@ -133,6 +135,9 @@ The book has five parts and 27 numbered chapters, plus a resources list.
 - **[B]** Tempo: the standard is one second down, no pause, explosive up, no pause (written 10X0). Hypertrophy responds similarly to other tempos if total work is similar. Slow tempos can be used to improve technique or lower injury risk.
 - **[B]** Fatigue lowers quality across a session. The first exercise gets the best effort. Order exercises by priority.
 - **[B]** Pairing exercises that use different muscles can shorten a session.
+- **[B/I]** Chapter 9's paired-set example alternates opposing movements to
+  save time. Account for work and rest between sets of the same exercise;
+  pairing is not a reason to rush or sacrifice movement quality.
 
 ### 3.6 Frequency [Ch 5, 7]
 
@@ -332,7 +337,12 @@ The book has five parts and 27 numbered chapters, plus a resources list.
 ### 4.9 Combining with other sports: relevance to climbers and mountain athletes [Ch 3, 6, 13]
 
 - **[B]** Sport skill comes first. Strength work is a support, not a substitute. Train sport skill when fresh.
-- **[B]** Suggested ratio for beginners and intermediates: about 80 percent sport practice and 20 percent strength and conditioning. The book says the same for climbing and parkour.
+- **[B]** Suggested ratio for beginners and intermediates: about 80 percent
+  sport practice and 20 percent physical preparation, including strength,
+  conditioning and mobility. The book applies this to climbing and parkour.
+- **[I]** This ratio is the author's heuristic, not a requirement or a
+  validated allocation for every athlete. Fit strength work to the athlete's
+  goals, available time, sport workload and recovery.
 - **[B]** If the athlete practises the sport five times a week or more, avoid large extra strength blocks. Skill-type work may still fit.
 - **[B]** If a coach exists, consult the coach. Err toward less.
 - **[B]** Do not copy sport movements with weights. Choose exercises that raise general strength or fix weak links.
@@ -689,7 +699,11 @@ Use this as a starting point. Adjust to the athlete's answers in section 7.
 
 ### 9.4 What was verified for this summary
 
-- Read: front matter, introduction, the main text and summaries of chapters 1 to 16 (theory, programming, warm-up, injury, lifestyle). Some sub-sections of chapters 2, 10, 11, 13 and 16 were skimmed or read only through summaries. Also read the intros and key notes of chapters 17 to 20, and the tendon, shoulder, wrist, nerve and back parts of chapter 21, and the shoulder and elbow parts of chapter 22.
+- Markdown conversion: read front matter, introduction, the main text and summaries of chapters 1 to 16 (theory, programming, warm-up, injury, lifestyle). Some sub-sections of chapters 2, 10, 11, 13 and 16 were skimmed or read only through summaries. Also read the intros and key notes of chapters 17 to 20, and the tendon, shoulder, wrist, nerve and back parts of chapter 21, and the shoulder and elbow parts of chapter 22.
 - Read exercise chapters 23 to 27 by heading ladders and by the intro or technique notes of the main families (handstand, pull-up, row, levers, muscle-up, cross, push-up, dip, planche, core, squat).
 - Not read line by line: individual technique text for every exercise level, most worked routine tables, and the nerve-glide and joint-noise sections in detail.
 - Quotes: none beyond isolated terms. No tables or progression lists copied.
+- EPUB: checked metadata, copyright page and contents, plus selected text in
+  chapters 3, 4, 8, 9, 10, 11, 12, 13 and 27. The exercise charts and images were
+  not visually assessed; this is not a full verification of the reference
+  or an endorsement of all book claims.
