@@ -9,6 +9,7 @@ import unittest
 
 
 RUNNER = Path(__file__).resolve().parents[2] / "run"
+ROOT = RUNNER.parent
 DOCKERFILE = RUNNER.parents[0] / "docker" / "runner.Dockerfile"
 DOCKER_IMAGE = "dotfiles-runner:local"
 MOCK_INSTALLER = """#!{python}
@@ -214,6 +215,64 @@ class RunTests(unittest.TestCase):
         self.assertEqual(result.returncode, 2)
         self.assertIn("--docker cannot be combined with --dry", result.stderr)
         self.assertEqual(self.docker_calls(), [])
+
+
+class CaskInstallerTests(unittest.TestCase):
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory(prefix="cask-installer-test-")
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        self.log = self.root / "brew.log"
+        brew = self.root / "brew"
+        brew.write_text(
+            '#!/bin/sh\nprintf "%s\\n" "$*" >> "$MOCK_LOG"\nexit "${BREW_STATUS:-0}"\n'
+        )
+        brew.chmod(0o755)
+        self.env = {
+            "PATH": f"{self.root}:/usr/bin:/bin",
+            "MOCK_LOG": str(self.log),
+        }
+
+    def run_installer(self, name, ostype):
+        return subprocess.run(
+            [
+                "/bin/bash",
+                "-c",
+                'OSTYPE="$1"; source "$2"',
+                "test",
+                ostype,
+                str(ROOT / "runs" / name),
+            ],
+            env=self.env,
+            text=True,
+            capture_output=True,
+            timeout=10,
+        )
+
+    def test_macos_installs_each_cask(self):
+        for name in ("capcut", "opera"):
+            with self.subTest(name=name):
+                result = self.run_installer(name, "darwin-test")
+                self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(
+            self.log.read_text().splitlines(),
+            ["install --cask capcut", "install --cask opera"],
+        )
+
+    def test_non_macos_does_not_run_brew(self):
+        for name in ("capcut", "opera"):
+            with self.subTest(name=name):
+                result = self.run_installer(name, "linux-gnu")
+                self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertFalse(self.log.exists())
+
+    def test_brew_failure_is_returned(self):
+        self.env["BREW_STATUS"] = "17"
+        for name in ("capcut", "opera"):
+            with self.subTest(name=name):
+                result = self.run_installer(name, "darwin-test")
+                self.assertEqual(result.returncode, 17)
+
 
 if __name__ == "__main__":
     unittest.main()
