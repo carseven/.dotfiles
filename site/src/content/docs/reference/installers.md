@@ -1,6 +1,6 @@
 ---
 title: Installer targets
-description: All 33 discoverable installer targets, their dependencies, supported branches, configuration changes, and limitations.
+description: All 35 discoverable installer targets, their dependencies, supported branches, configuration changes, and limitations.
 ---
 
 Invoke these targets through `./run`, from a reviewed checkout.
@@ -62,6 +62,13 @@ Review the upstream script before executing it. No browser profile is configured
 
 macOS installs **both `btop` and `htop`** through Homebrew.
 Linux runs `sudo snap install btop`, so it requires a working Snap installation rather than only `apt`.
+
+## `runs/capcut`
+
+**Use:** `./run capcut`. **Platform:** macOS only.
+
+Installs the CapCut application through the Homebrew `capcut` cask.
+It does not configure an account or application preferences.
 
 ## `runs/dbeaver`
 
@@ -225,6 +232,13 @@ it does **not** copy the repository's `init.lua`.
 
 Installs Obsidian through Homebrew. It does not create or synchronize a vault.
 
+## `runs/opera`
+
+**Use:** `./run opera`. **Platform:** macOS only.
+
+Installs the Opera browser through the Homebrew `opera` cask.
+It does not configure a browser profile or synchronization.
+
 ## `runs/rectangle`
 
 **Use:** `./run rectangle`. **Platform:** macOS only.
@@ -341,7 +355,7 @@ See [Shell commands](../shell-commands/) before using the copied commands.
 
 ## Files that are not dispatcher targets
 
-The current inventory contains 33 executable installer scripts.
+The current inventory contains 35 executable installer scripts.
 `runs/docker` is not executable and is not discovered by `run`.
 Configuration files and personal-skill helpers are also outside this installer inventory.
 Do not assume that a filename under `runs/` is runnable.
